@@ -10,12 +10,55 @@
 <body>
 
     <!-- cabeçalho -->
-     <header>
-
+     <header class="content-header">
+        <h1 class="content-header__title">Catálogo de filmes</h1>
+        <span class="content-header__text">Exemplos:</span>
      </header>
  
      <!-- corpo principal -->
-      <main>
+      <main class="content-main">
+
+        <table class="table-films">
+
+            <!-- Descrição da tabela para leitores de tela - Acessibilidade -->
+            <caption>Tabela de catálogo de filmes</caption>
+
+            <thead class="table-films__header">
+
+                <tr class="table-films__header--content">
+                    <th class="table-films__header--titulo" scope="col">Cartaz</th>
+                    <th class="table-films__header--titulo" scope="col" >Sinopse</th>
+                    <th class="table-films__header--titulo" scope="col" >Trailer</th>
+                    <th class="table-films__header--titulo" scope="col" >Atores</th>
+                    <th class="table-films__header--titulo">Data de lançamento</th>
+                    <th class="table-films__header--titulo" scope="col" >Período em acrtaz</th>
+                    <th class="table-films__header--titulo" scope="col" >Narração da Sinopse</th>
+                </tr>
+            </thead>
+                
+
+            <tbody class="table-films__body">
+
+                <tr scope="row" class="table-films__body--container">
+
+                    <td class="table-films__body--content">
+                        <img src="./src/img/cartaz_fazendo_meu_filme.webp" alt="cartaz_de_fazendo_meu_filme">
+                    </td>
+                    <td class="table-films__body--content">Tudo muda na vida de Estefânia (ou melhor, Fani!) quando ela é aprovada em 1º lugar para um intercâmbio internacional. Agora ela precisa decidir se fica no Brasil e continua com sua rotina ou se aventura em outro país e fica longe do seu crush Léo.</td>
+                    <td class="table-films__body--content">
+                        <iframe width="560" height="315" src="https://www.youtube.com/embed/95-nD4GX4JM?si=tz5awGgJ2srnTIGD" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </td>
+                    <td class="table-films__body--content">Bela Fernandes, Xande Valois,Alanys Santos, Júlia Svacinna, Giovanna Chaves, Kíria Malheiros, Pedro David, Matheus Costa, Caio Paduan, Samara Felippo, Anderson Lima.
+                    </td>
+                    <td class="table-films__body--content">14/02/2024</td>
+                    <td class="table-films__body--content">Dois mêses</td>
+
+
+                </tr>
+
+            </tbody>
+
+        </table>
 
       </main>
 
