@@ -24,5 +24,14 @@
     margin: 0 15px;
 }
 
+.table-films{
+    display: flow-root;
+    grid-column: fr7;
+    width: 100%;
+    height: 100%;
+    background-color: rgb(219, 247, 247);
+
+}
+
 
 
