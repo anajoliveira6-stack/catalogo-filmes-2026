@@ -33,5 +33,14 @@
 
 }
 
+.table-films__header{
+
+    width: 100%;
+    background-color: rgb(102, 157, 240);
+    text-align: ceneter;
+    height: 30px;
+}
+
+
 
 
