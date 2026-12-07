@@ -64,4 +64,15 @@ background-color: rgb(219, 247, 247);
 padding: 5px;
 }
 
+.table-films__body--content-date{ 
+    width: 100px;
+}
+
+.body-content__img{ 
+    width: 200px; height: 250px;}
+
+.table-films__body--content-time{width: 100px;}
+.table-films__body--content-audio{ width: 500px;}
+
+
 
